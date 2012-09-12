@@ -1,9 +1,10 @@
-Eindverslag MuSeUM Plus
-Juli 2012
-Samenvatting
+Eindverslag MuSeUM Plus - Juli 2012
+
+# Samenvatting
 Belangrijkste conclusie bij de afronding van het project MuSeUM Plus is dat de praktijk weerbarstig is. Het grootste deel van de doelen die we ons bij het begin stelden is gerealiseerd. De ingebruikname van de ontwikkelde producten in en buiten het Gemeentemuseum tijdens de looptijd van het project bleek echter niet haalbaar. Eens te meer werd duidelijk dat softwaretoepassingen pas geaccepteerd worden als ze uitontwikkeld zijn en zichtbaar aantonen dat ze van nut zijn. Dit gegeven veranderde de aard van het project van een experimentele zoektocht in een ontwikkelingstraject van overtuigende producten. Er kwam naar verhouding meer nadruk te liggen op de ontwerpfase van de verschillende onderdelen. Het MuSeUM Plus project moest de theoretische aanbevelingen uit het voorafgaande Catch project MuSeUM toepassen in de praktijk. Dit uitgangspunt bleef, ook bij de veranderde aanpak, telkens overeind. Eén van de aanbevelingen van het oorspronkelijke project bleek echter lastig uitvoerbaar. Het zoeken met behulp van relaties tussen verschillende databases leverde zulke praktische problemen op dat dit onderdeel opgeleverd moest worden in een schetsmatige uitvoering, los van de overige eindproducten.
  
-MuSeUM Plus
+# MuSeUM Plus
+
 Het MuSeUM Plus project is gericht op het ondersteunen en zo mogelijk verbeteren van de collectieontsluiting van musea. Daarbij gaat het uit van een aantal observaties:
 
 •	In veel musea is de informatie over de collectie verspreid over meerdere informatiesystemen.
@@ -13,7 +14,9 @@ Het MuSeUM Plus project is gericht op het ondersteunen en zo mogelijk verbeteren
 •	Veel musea kampen met een gebrek aan middelen voor collectieontsluiting
 •	Museummedewerkers zijn in het algemeen huiverig om ongeredigeerde informatie op grote schaal beschikbaar te stellen
 Gevolg van bovenstaande praktijk is dat het vinden van relevante informatie zonder tussenkomst van een intermediair veelal niet mogelijk is en dat er in verhouding weinig museummedewerkers beschikbaar zijn voor deze taak. MuSeUM Plus biedt musea en andere erfgoedinstellingen de mogelijkheid om hun informatiesystemen zonder tussenkomst van een intermediair doorzoekbaar te maken en het resultaat zo goed mogelijk te rangschikken naar relevantie. MuSeUM Plus maakt daarbij een onderscheid tussen zoeken naar en presenteren van relevante informatie. Het is aan elke afzonderlijke instelling om te bepalen hoeveel informatie uit de afzonderlijke informatiebronnen direct beschikbaar wordt gesteld. De gebruiker weet na het zoeken in welke bronnen zich mogelijk relevante informatie bevindt, maar zal alleen de openbare informatie direct kunnen raadplegen.
-Het project
+
+# Het project
+
 Het aan MuSeUM PLUS voorafgaande Catch project MuSeUM leverde een reeks aanbevelingen op m.b.t. manipulatie van queries en query-resultaten om een zo goed mogelijk resultaat te verkrijgen bij het integraal doorzoeken van (gekoppelde) vervuilde databases. Bovendien is tijdens MuSeUM een eerste aanzet gegeven voor een experimenteel platform voor uitwisselen ideeën, testen prototypen, ontwikkelen nieuwe functionaliteit (Geméén).
 MuSeUM-PLUS heeft beide onderdelen als startpunt gebruikt voor de eigen ontwikkelingen. Daarbij moesten de beperkingen van MuSeUM worden weggenomen. Het oorspronkelijke Catch project werkte met een vaste set gegevens (eenmalige dump van de collecties van het Gemeentemuseum Den Haag (gM), voor een beperkte groep gebruikers (de onderzoekers) en ten behoeve van een specifiek doel (wetenschappelijke experimenten). MuSeUM-PLUS moest gebaseerd worden op up to date bestanden en geschikt zijn voor verschillende gebruikers en meerdere toepassingen (in het bijzonder: andere databases dan die van het gM). Daarvoor zou o.a. het platform Geméén ook geschikt gemaakt moeten worden voor externe gebruikers.
 Bij de start van het project werden de volgende voornemens geformuleerd: 
@@ -33,7 +36,7 @@ De aankondiging en toelichting van onze Catch Plus plannen in het museum hebben 
 
 Een vergelijkbare ontwikkeling deed zich voor n.a.v. gesprekken met het Catch Plus bureau. Er werden een aantal interessante aanknopingspunten gevonden tussen het MuSeUM plus project en de centrale deliverables van Catch Plus (o.a de ontwikkelingen rond de PURLs en OAI). Dit had tot gevolg dat we onze plannen in dit ruimere perspectief moesten bekijken.  In het algemeen kan worden geconcludeerd dat onze plannen veel uitgebreider hebben uitgewerkt dan oorspronkelijk bedacht om op die manier rekening te houden met zeer waarschijnlijke toekomstige ontwikkelingen in en rond het museum.
 
-De deliverables
+# De deliverables
 
 D2.2.2 	Importmodule voor (Adlib)museumcollecties in Drupal M19
 Een module voor het open source cms Drupal waarmee musea collectiegegevens van AdLib kunnen inlezen in Drupal via XML.
@@ -77,12 +80,12 @@ D2.2.5 	Planning verdere uitbreiding MuSeUM-object / O_og M24
 
 Het echte testen en bijschaven was helaas niet haalbaar binnen de doorlooptijd van het project. Na officiële afronding in juni 2012 zal nog een testronde worden doorlopen om de grootste bugs in kaart te brengen en zo mogelijk op te lossen. Het Gemeentemuseum zal zorgdragen voor een verdere verfijning van de producten binnen de eigen toepassingen. Voor meer generieke doorontwikkeling is aparte aansturing en financiering noodzakelijk.
 
-Toepassingen Catch Plus producten in het gM
+# Toepassingen Catch Plus producten in het gM
 
 Het Gemeentemuseum Den Haag wil in de komende periode een versnelling bewerkstelligen in het beschikbaarstellen van informatie over de collectie. Het museum zoekt daarbij naar een goede balans tussen een verantwoorde presentatie en een zo groot mogelijke toegankelijkheid van de informatiebronnen. Het zal initiatieven ontplooien om de meest recente gegevens over de museumobjecten in hun context te presenteren én het zal het publiek de mogelijkheid bieden om de gehele collectie te doorzoeken en mee te helpen met het verzamelen van ontbrekende informatie. Op de centrale website van het museum zal de eigen verzameling worden gepresenteerd als een onuitputtelijke bron van inspiratie en onderzoek waar telkens weer andere verbanden tussen de objecten kunnen worden gelegd en waarin iedereen wat van zijn gading kan vinden. Naast schatkamer is het museum echter ook een rijke bron van ervaring en expertise. Op een aantal gebieden geldt het Gemeentemuseum als dé autoriteit  of een belangrijke expert. Deze kwalificatie is gebaseerd op de aanwezigheid van een belangrijke deelcollectie, gespecialiseerde medewerkers en een opgebouwde historie van presentaties en publicaties rond het onderwerp. Het Gemeentemuseum zal in de komende jaren ook deze kwaliteit inzetten in verantwoorde en goed toegankelijke online presentaties waarin telkens een thema centraal staat. Beide online presentatievormen zullen gebruik maken van de resultaten van het MuSeUM Plusproject. De zoekmachine MuS zal worden aangeboden bij de online collectiepresentatie van het museum. Hiermee kan het publiek antwoord krijgen op de vraag of er zich in de collectie van het Gemeentemuseum voor hen relevante objecten bevinden, ook als deze nog niet online zijn gepubliceerd. Op het experimentele platform Geméén zal de mogelijkheid worden geboden om het gevonden resultaat te beoordelen en te bewerken en daarmee de basis te leggen voor een nieuwe zgn. expertisesite.
 Met de hierboven beschreven integratie van de MuSeUM Plus deliverables in de beleidsuitgangspunten van het Gemeentemuseum wordt de basis gelegd voor een duurzaam onderhoud en verdere uitbouw van de verschillende modules. Alle onderdelen zijn, hoewel generiek en open qua ontwerp, door en voor het museum ontwikkeld. Hiermee is het Gemeentemuseum ook eigenaar van alle hiermee samenhangende intellectuele rechten. De auteursrechten van de functionele en visuele ontwerpen van Geméén / O_og zijn via een contract overgedragen. De bredere toepassing van de MuSeUM Plus producten waarbij bijvoorbeeld in één zoekactie databases van meerdere instellingen kunnen worden doorzocht is hiermee echter nog niet verzekerd. Het Gemeentemuseum zal de ontwikkelde producten en de opgedane expertise kunnen inbrengen in een dergelijke ontwikkeling maar ziet zichzelf niet als centrale moderator. Voor het toepassen van de producten in een bredere context zijn aanvullende initiatieven nodig.
 
-Toepassingen Catch Plus producten in bredere context
+# Toepassingen Catch Plus producten in bredere context
 
 Van elk Catch Plus deelproject is een businessplan opgesteld waarin de mogelijkheden van doorontwikkeling van de producten is geïnventariseerd. Dit is een schetsmatig en beknopt overzicht. Het is belangrijk om de meerwaarde van de MuSeUM Plus producten nog wat uitvoeriger te beschrijven.
 
@@ -95,7 +98,7 @@ De inschatting is dat vooral directies van erfgoedinstellingen (in het bijzonder
 
 Om potentiële partners voor het verder uitbouwen van de MuSeUM Plus producten te verzamelen zal een actieve promotie van producten en achterliggende ideeën moeten worden opgezet. Via o.a. presentaties en demonstraties kunnen geïnteresseerde instellingen worden benaderd en gevraagd worden om bijdragen. Het Gemeentemuseum wil hier graag aan meewerken en stelt daarvoor de eigen projectcoördinator Catch Plus beschikbaar. 
 
-Centrale diensten Catch Plus
+# Centrale diensten Catch Plus
 
 Met name de initiatieven die door het Catch Plus Bureau zijn genomen op het gebied van OAI-PMH, persistent identifiers en de zgn. annotatie workspaces sluiten nauw aan bij het MuSeUM Plus project. Het MuSeUM Plus project heeft in de verschillende ontwerpen de zgn. PIDs opgenomen en sluit daarmee aan op de ontwikkelingen rondom de persistente identifiers. Op iets meer afstand zijn de ontwikkelingen rond de centrale deliverables van Catch Plus Vocabulary and Alignment Repository en de Annotatie Repository gevolgd. 
 Bij alle ontwikkelde software is in gestreefd naar het zo generiek mogelijk opzetten van de verschillende onderdelen, dwz. onafhankelijk van de specifieke praktijk binnen het Gemeentemuseum en de daar gebruikte software (Adlib). 
