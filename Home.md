@@ -2,7 +2,7 @@ Welkom op het Catch plus Museum project. Het MuSeUM Plus project is gericht op h
 
 Achtergrondinformatie is te lezen in het [eindverslag](./wiki/MuSeUM-Plus)
 
-Technische achtergrond
+## Technische achtergrond
 
 De zoekmachine Catch is gebouwd in Drupal en SOLR en bestaat uit:
 - een inleesgedeelte gebaseerd op de feeds module dat de collectie inleest uit een bestaande collectiedatabase. Voor het gemeentemuseum is dit opgezet om te verbinden met Adlib, maar het is ook geschikt om te verbinden met andere collectiesystemen
