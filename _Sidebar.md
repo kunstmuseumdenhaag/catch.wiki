@@ -3,6 +3,7 @@
 * [[functioneel ontwerp|Functioneel-ontwerp]]
 * [[technisch ontwerp|Technisch-ontwerp]]
  * [[mus API|mus-API]]
+ * [[Adlib module|Adlib-module]]
 * [[installatiehandleiding]]
  * [[configuratie Feeds module|Feeds-module]]
  * [[configuratie search API module|searchAPI-module]]
