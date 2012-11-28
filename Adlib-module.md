@@ -9,10 +9,11 @@ De Adlib service zorgt voor de volgende zaken:
 " logout
 " startsession " endsession
 
-Deze service zorgt ervoor dat aan de volgende specificaties wordt voldaan:
-* adres (+inlog) Adlib database invullen, er wordt een lijst databases aangevraagd via
-http://test2.adlibsoft.com/api/wwwopac.ashx?command=listdatabases
-* http://test2.adlibsoft.com/api/wwwopac.ashx?command=getversion om de Adlibversie op te vragen, gebruiken om de module te checken of de module compatible is
+Dit deel zorgt verder voor:
+* Opvragen Adlibversie, gebruikt om te checken of de module compatible is
 * opvangen van foutmeldingen
 * dblog vullen met handelingen
 * Permissies voor adlib configuratie en updaten database.
+
+##Afhandeling ophalen afbeeldingen
+Als er een afbeelding in Adlib wordt opgehaald zal deze in Drupal gezet moeten worden zodat alle voordelen van de afbeelding afhandeling door Drupal gebruikt kunnen worden. De afbeelding zal pas worden opgehaald, als de content in Drupal bekeken wordt (lazy load).
