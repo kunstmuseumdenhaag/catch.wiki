@@ -1,4 +1,13 @@
-De interface bestaat uit een aantal onderdelen die in komende paragrafen behandeld worden.
+De interface bestaat uit een aantal onderdelen.
+
+The adlibapi module is a module which enables Drupal to connect to museum database software 'adlib' by adlibsoft. The basic module provides api functions, as well as connection settings for an unlimited amount databases (using ctools).
+Based on the api module, these submodules can perform different tasks:
+- adlibapi_feeds: Feeds integration allows to synchronize the adlib data to Drupal nodes with cck fields
+- adlibapi_image: Allows to retrieve images from the adlib image server at node load.
+
+The basic communication with the adlib server is handled by specialised classes which are general php classes and could be used in any PHP project.
+The classes are now included in the module, but could later be supplied as stand alone, using the library module.
+
 #Adlib service
 De Adlib service zorgt voor de volgende zaken:
 * Inloggen op de Adlib server
