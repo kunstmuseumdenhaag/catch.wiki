@@ -7,5 +7,5 @@
 * [[installatiehandleiding]]
  * [[configuratie Feeds module|Feeds-module]]
  * [[configuratie search API module|searchAPI-module]]
- * [[configuratie Adlib module|Adlib-module]]
+ * [[configuratie Adlib module|configuratie-Adlib-module]]
 * [[beheerdershandleiding]]
