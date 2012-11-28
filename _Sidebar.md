@@ -2,6 +2,6 @@
 
 * [[installatiehandleiding]]
 * [[beheerdershandleiding]]
-* [[functioneel ontwerp|Functioneel_Ontwerp]]
-* [[technisch ontwerp|Technisch_Ontwerp]]
+* [[functioneel ontwerp|Functioneel-ontwerp]]
+* [[technisch ontwerp|Technisch-ontwerp]]
 * [[mus API]]
