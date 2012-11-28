@@ -135,7 +135,8 @@ All parameters related to highlighting can be used.
 
 ####wt
 The response writer parameter. Same as in Solr. Use wt=json to get json responses instead of xml.
-Fields
+
+###Fields
 The table below represents all fields that can be used for all different use cases.
 * Name
 * Type
