@@ -1,1 +1,1 @@
-Dit is een initiatief van Gemeentemuseum Den Haag, ondersteund door Catch plus.
+Dit is een initiatief van Gemeentemuseum Den Haag in het kader van het zgn. [http://www.catchplus.nl/|Catch Plus]  project.
