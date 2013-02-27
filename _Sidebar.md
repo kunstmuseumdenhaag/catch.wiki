@@ -6,6 +6,5 @@
  * [[Adlib module|Adlib-module]]
 * [[installation instructions|Installation-instructions]]
  * [[configuration of the Adlib module and Feeds importer|Configuration-adlib-and-feeds-importer]]
- * [[configuratie search API module|searchAPI-module]]
- * [[configuratie Adlib module|configuratie-Adlib-module]]
+ * [[configuratie search API module|Configuration-of-the-Search-API-module]]
 * [[beheerdershandleiding]]
