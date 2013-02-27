@@ -7,6 +7,6 @@ Zie het [eindverslag](./wiki/MuSeUM-Plus)
 zie ook:
 
 * [MUSEUM+ project](http://www.den.nl/project/165/MUltiple-collection-SEarching-Using-Metadata)
-* [Artikel begeleidinscommissie (PDF)](http://www.den.nl/art/uploads/files/uitwerking%20artikel%20begeleidingscie-def.pdf)
-* [Zoek de verschillen](http://gemeen2.gemeentemuseum.nl/werkgroep/bijdrage/zoek-de-verschillen)
-* [Zoek de verschillen - vervolg](http://gemeen2.gemeentemuseum.nl/werkgroep/bijdrage/zoek-de-verschillen-vervolg)
+* [Artikel begeleidingscommissie (PDF)](http://www.den.nl/art/uploads/files/uitwerking%20artikel%20begeleidingscie-def.pdf)
+* [Zoek de verschillen - blog op Gemeen](http://gemeen2.gemeentemuseum.nl/werkgroep/bijdrage/zoek-de-verschillen)
+* [Zoek de verschillen - vervolg - blog op Gemeen](http://gemeen2.gemeentemuseum.nl/werkgroep/bijdrage/zoek-de-verschillen-vervolg)
