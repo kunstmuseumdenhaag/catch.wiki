@@ -5,7 +5,7 @@
  * [[mus API|mus-API]]
  * [[Adlib module|Adlib-module]]
 * [[installatiehandleiding|Installation-instructions]]
- * [[configuratie Feeds module|Feeds-module]]
+ * [[configuratie Adlib module en Feeds importer|Configuration of the adlib module and the feeds importer]]
  * [[configuratie search API module|searchAPI-module]]
  * [[configuratie Adlib module|configuratie-Adlib-module]]
 * [[beheerdershandleiding]]
