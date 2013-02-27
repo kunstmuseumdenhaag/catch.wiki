@@ -2,10 +2,10 @@ There is extensive documentation about the configuration of the search api modul
 
 1. The field names (e.g. author) need to be defined in the schema.xml of Solr.
 2. The field names of the Drupal node need to be mapped to the names as chosen in the schema.xml in Solr.
-3. If you want to do the copying of different fields to the search fields (who, where etc) add the 
 
 ### Field names in schema.xml
 
+If you want to do the copying of different fields to the search fields (who, where etc) add the Field names in schema.xml
 Below, an excerpt of the catch schema.xml containing the field definitions is shown:
 
 	 <!-- MuS search specific fields -->
