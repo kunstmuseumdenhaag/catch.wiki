@@ -2,7 +2,8 @@ Welkom op het Catch plus Museum project. Het MuSeUM Plus project is gericht op h
 
 #Achtergrondinformatie
 
-Zie het [eindverslag](./wiki/MuSeUM-Plus)
+Zie onze [projectpagina](http://gemeentemuseum.github.com/catch/)
+Zie ook het [eindverslag](./wiki/MuSeUM-Plus)
 
 zie ook:
 
