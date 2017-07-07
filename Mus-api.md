@@ -1,4 +1,4 @@
-#MuS Service Api
+# MuS Service Api
 
 Api definition for the MuS museum search service
 
