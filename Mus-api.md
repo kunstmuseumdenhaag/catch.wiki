@@ -91,8 +91,6 @@ Some documents in the search index are marked private. This means that the suppl
 The contents of some private documents can be showed using an api key. Example:
 <a href="http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrandt&mus_apikey=4f8e8f9e7fa36a">http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrandt&mus_apikey=4f8e8f9e7fa36a</a>
 
-    http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrandt nachtwacht&mus_apikey=4f8e8f9e7fa36a
-
 The API can be used without apikey.
 
 ### Mus query syntax
@@ -105,7 +103,7 @@ A more complex query syntax is not supported and will not be supported in the fu
 
 Because MuS is powered by Solr all the parameters not prefixed by mus_ are just standard Solr parameters which will function as expected. Below are the parameters which will be supported by MuS. MuS is build as a simple query modifier which just passes supported parameters and filters out unsupported ones. The mechanism for this is a blacklist.
 
-More information on these parameters can be found on the Solr wiki pages: http://http://wiki.apache.org/solr.
+More information on these parameters can be found on the Solr wiki pages: http://wiki.apache.org/solr.
 
 #### rows
 
