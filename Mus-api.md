@@ -23,6 +23,15 @@ The result is returned as xml, but can be returned as json by adding &wt=json to
 
 For the sake of readibility, all urls are not escaped in this document. Don't forget to escape the url's in your own code!
 
+## Access
+
+Access to the Catch server, hosted by Gemeentemuseum Den Haag is 2 fold:
+
+- IP based access to the server
+- API key access to the server (not enforced currently)
+
+Access can be requested by sending a message to ict @ gemeentemuseum .nl
+
 ## Api definition
 
 Below, the api definition is given. First an overview of the request format is given followed by the response format. Then MuS specific documentation is given followed by an overview of all supported Solr parameters. The available fields for display and faceting are also covered. At the end some examples are given.
