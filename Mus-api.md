@@ -133,13 +133,20 @@ example:
 - http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrandt&start=5
 
 #### sort
-Sorting can be done on the "score" of the document, or on any of the fields which is marked sortable in the field list futher on in the document.
-You can sort by index id using sort=_docid_ asc or sort=_docid_ desc.
+
+Sorting by default is on scoring.
+
+<!-- Sorting can be done on the "score" of the document, or on any of the fields which is marked sortable in the field list futher on in the document.
+You can sort by index id using sort=_docid_ asc or sort=_docid_ desc. -->
 
 #### fq
 "fq" stands for Filter Query.
 This parameter can be used to specify a query that can be used to restrict the super set of documents that can be returned, without influencing score. It can be very useful for speeding up complex queries since the queries specified with fq are cached independently from the main query.
 This parameter is mainly used to implement faceted browsing of the results.
+
+Example:
+
+- http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrandt&fq=what:pentekening
 
 #### fl
 This parameter can be used to specify a set of fields to return, limiting the amount of information in the response. When returning the results to the client, only fields in this list will be included.
@@ -149,8 +156,8 @@ example:
 
 - http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrandt&fl=raw
 
-#### facet, facet.*
-All parameters related to faceting can be used. Also per field facet settings (i.e. creator.facet.sort = index) can be send. Of course this is only true for the fields which can be used for faceting (see field list).
+<!-- #### facet, facet.*
+All parameters related to faceting can be used. Also per field facet settings (i.e. creator.facet.sort = index) can be send. Of course this is only true for the fields which can be used for faceting (see field list). -->
 
 <!-- #### hl, hl.*
 All parameters related to highlighting can be used. -->
@@ -216,8 +223,8 @@ The table below represents all fields that can be used for all different use cas
 |￼￼alternative_number |￼￼string |x
 |￼￼alternative_number_type |￼￼￼￼string |x
 
-### Faceting
-The MuS search engine uses standard Solr faceting. Each field can be used for facetting.
+<!-- ### Faceting
+The MuS search engine uses standard Solr faceting. Each field can be used for facetting. -->
 
 <!-- ### Highlighting
 The MuS search engine uses standard Solr Highlighting. For an explanation, use the Solr docu about highlighting. -->
