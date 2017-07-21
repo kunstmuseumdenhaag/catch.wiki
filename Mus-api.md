@@ -119,10 +119,18 @@ More information on these parameters can be found on the Solr wiki pages: http:/
 This parameter is used to paginate results from a query. When specified, it indicates the maximum number of documents from the complete result set to return to the client for every request. (You can consider it as the maximum number of result appear in the page).
 The default value is "10".
 
+example:
+
+- http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrandt&rows=3
+
 #### start
 
 This parameter is used to paginate results from a query. When specified, it indicates the offset in the complete result set for the queries where the set of returned documents should begin. (i.e. the first record appear in the result set is the offset).
 The default value is "0".
+
+example:
+
+- http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrandt&start=5
 
 #### sort
 Sorting can be done on the "score" of the document, or on any of the fields which is marked sortable in the field list futher on in the document.
@@ -137,169 +145,82 @@ This parameter is mainly used to implement faceted browsing of the results.
 This parameter can be used to specify a set of fields to return, limiting the amount of information in the response. When returning the results to the client, only fields in this list will be included.
 Any field further in the document which is marked as retrievable can be included.
 
+example:
+
+- http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrandt&fl=raw
+
 #### facet, facet.*
 All parameters related to faceting can be used. Also per field facet settings (i.e. creator.facet.sort = index) can be send. Of course this is only true for the fields which can be used for faceting (see field list).
 
-#### hl, hl.*
-All parameters related to highlighting can be used.
+<!-- #### hl, hl.*
+All parameters related to highlighting can be used. -->
 
 #### wt
-The response writer parameter. Same as in Solr. Use wt=json to get json responses instead of xml.
+The response writer parameter. Same as in Solr. Use wt=json to get JSON responses instead of XML. note here that the response object can be set to JSON, yet the response content is still XML.
+
+example:
+
+- http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrandt&wt=json
 
 ### Fields
 The table below represents all fields that can be used for all different use cases.
-* Name
-* Type
-Multiple
-* PIDnumber
-* string
-* who
-* fulltext
-* x
-* what
-* fulltext
-* x
 
-* Name
-* Type
-* Multiple
-￼￼where
-￼￼fulltext
-￼x
-￼￼when
-￼￼￼￼fulltext
-￼￼￼x
-￼￼how
-￼￼fulltext
-￼x
-￼￼raw
-￼￼￼￼fulltext
-￼￼￼x
-￼￼object_number
-￼￼string
-￼￼￼object_name
-￼￼￼￼fulltext
-￼￼￼x
-￼￼creator
-￼￼fulltext
-￼x
-￼￼production_place
-￼￼￼￼fulltext
-￼￼￼x
-￼￼material
-￼￼fulltext
-￼x
-￼￼technique
-￼￼￼￼fulltext
-￼￼￼x
-￼￼title
-￼￼fulltext
-￼x
-￼￼production_date_start
-￼￼￼￼fulltext
-￼￼￼x
-￼￼production_date_end
-￼￼fulltext
-￼x
-￼￼production_period
-￼￼￼￼fulltext
-￼￼￼x
-￼￼inscription_date
-￼￼fulltext
-￼x
-￼￼inscription_maker
-￼￼￼￼fulltext
-￼￼￼x
-￼￼documentation_title
-￼￼fulltext
-￼x
-￼￼documentation_title_lref
-￼￼￼￼string
-￼￼￼x
-￼￼reproduction_reference
-￼￼string
-￼x
-￼￼part_of_reference
-￼￼￼￼string
-￼￼￼x
-￼￼part_of_title
-￼￼fulltext
-￼x
-￼￼parts_reference
-￼￼￼￼string
-￼￼￼x
-￼￼related_object_reference
-￼￼fulltext
-￼x
-￼￼parts_title
-￼￼￼￼fulltext
-￼￼￼x
-￼￼related_object_title
-￼￼￼fulltext
-￼￼x
-￼
-￼￼￼Name
-￼￼￼￼Type
-￼￼￼Multiple
-￼￼production_reason
-￼￼fulltext
-￼x
-￼￼edit_date
-￼￼￼￼string
-￼￼￼x
-￼￼institution_name
-￼￼fulltext
-￼￼￼reproduction_identifier_URL
-￼￼￼￼string
-￼￼￼x
-￼￼chronicle_title
-￼￼fulltext
-￼x
-￼￼chronicle_title_lref
-￼￼￼￼fulltext
-￼￼￼x
-￼￼title_short_description
-￼￼fulltext
-￼￼￼creation_presentation
-￼￼￼￼fulltext
-￼￼￼￼￼production_place_presentation
-￼￼fulltext
-￼￼￼production_date_presentation
-￼￼￼￼fulltext
-￼￼￼￼￼dimensions_presentation
-￼￼fulltext
-￼￼￼material_technique_presentation
-￼￼￼￼fulltext
-￼￼￼￼￼credit_line
-￼￼fulltext
-￼x
-￼￼description_paragraph_presentation
-￼￼￼￼fulltext
-￼￼￼x
-￼￼description_qualification_presentation
-￼￼fulltext
-￼x
-￼￼description
-￼￼￼￼fulltext
-￼￼￼x
-￼￼tags
-￼￼fulltext
-￼x
-￼￼ss_title
-￼￼￼￼fulltext
-￼￼￼x
-￼￼alternative_number
-￼￼string
-￼x
-￼￼alternative_number_type
-￼￼￼￼string
-￼￼￼x
+|Name |Type |Multiple |
+| --- | --- | --- |
+|PIDnumber |string | |
+|who |fulltext |x |
+|what |fulltext |x |
+| ￼￼where | ￼￼fulltext | x |
+| ￼￼when |￼￼￼￼fulltext | ￼￼￼x
+| ￼￼how |￼￼fulltext |￼x
+|￼￼raw |￼￼￼￼fulltext |￼￼￼x
+|￼object_number |￼￼string | |
+|￼￼￼object_name |￼￼￼￼fulltext |￼￼￼x
+| ￼￼creator | ￼￼fulltext | ￼x
+| ￼￼production_place | ￼￼￼￼fulltext | ￼￼￼x
+| ￼￼material | ￼￼fulltext | ￼x
+| ￼￼technique | ￼￼￼￼fulltext | ￼￼￼x
+| ￼￼title | ￼￼fulltext | ￼x
+| ￼￼production_date_start | ￼￼￼￼fulltext | ￼￼￼x
+| ￼￼production_date_end | ￼￼fulltext | ￼x
+| ￼￼production_period | ￼￼￼￼fulltext | ￼￼￼x
+| ￼￼inscription_date | ￼￼fulltext | ￼x
+| ￼￼inscription_maker | ￼￼￼￼fulltext | ￼￼￼x
+| ￼￼documentation_title | ￼￼fulltext | ￼x
+| ￼￼documentation_title_lref | ￼￼￼￼string | ￼￼￼x
+| ￼￼reproduction_reference | ￼￼string | ￼x
+| ￼￼part_of_reference | ￼￼￼￼string | ￼￼￼x
+| ￼￼part_of_title | ￼￼fulltext | ￼x
+| ￼￼parts_reference | ￼￼￼￼string | ￼￼￼x
+| ￼￼related_object_reference | ￼￼fulltext | ￼x
+| ￼￼parts_title | ￼￼￼￼fulltext | ￼￼￼x
+| ￼￼related_object_title | ￼￼￼fulltext | ￼￼x
+|￼￼ production_reason |￼￼ fulltext | ￼x
+|￼￼ edit_date |￼￼￼￼string |￼￼￼ x
+| institution_name |￼￼ fulltext | |
+|￼￼￼reproduction_identifier_URL |￼￼￼￼string |￼￼￼x
+|￼￼chronicle_title |￼￼fulltext |￼x
+|￼￼chronicle_title_lref |￼￼￼￼fulltext |￼￼￼x
+| ￼￼title_short_description | ￼￼fulltext | |
+| ￼￼￼creation_presentation | ￼￼￼￼fulltext | |
+| ￼￼￼￼￼production_place_presentation | ￼￼fulltext | |
+| ￼￼￼production_date_presentation | ￼￼￼￼fulltext | |
+| ￼￼￼￼￼dimensions_presentation | ￼￼fulltext | |
+| ￼￼￼material_technique_presentation | ￼￼￼￼fulltext | |
+|￼￼￼￼￼credit_line |￼￼fulltext |x
+|￼￼description_paragraph_presentation |￼￼￼￼fulltext |x
+|￼￼description_qualification_presentation |￼￼fulltext |x
+|￼￼description |￼￼￼￼fulltext |x
+|￼￼tags |￼￼fulltext |x
+|￼￼ss_title |￼￼￼￼fulltext |x
+|￼￼alternative_number |￼￼string |x
+|￼￼alternative_number_type |￼￼￼￼string |x
 
 ### Faceting
 The MuS search engine uses standard Solr faceting. Each field can be used for facetting.
 
-### Highlighting
-The MuS search engine uses standard Solr Highlighting. For an explanation, use the Solr docu about highlighting.
+<!-- ### Highlighting
+The MuS search engine uses standard Solr Highlighting. For an explanation, use the Solr docu about highlighting. -->
 
 ### Detail request
 To get all the information for a specific result, a detail request can be done. The request format is as follows:
