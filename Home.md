@@ -3,11 +3,11 @@ Welkom op het Catch plus Museum project. Het MuSeUM Plus project is gericht op h
 #Achtergrondinformatie
 
 Zie onze [projectpagina](http://gemeentemuseum.github.com/catch/)
-Zie ook het [eindverslag](./wiki/MuSeUM-Plus)
+Zie ook het [[eindverslag|MuSeUM-Plus]]
 
 zie ook:
 
 * [MUSEUM+ project](http://www.den.nl/project/165/MUltiple-collection-SEarching-Using-Metadata)
 * [Artikel begeleidingscommissie (PDF)](http://www.den.nl/art/uploads/files/uitwerking%20artikel%20begeleidingscie-def.pdf)
-* [Zoek de verschillen - blog op Gemeen](http://gemeen2.gemeentemuseum.nl/werkgroep/bijdrage/zoek-de-verschillen)
-* [Zoek de verschillen - vervolg - blog op Gemeen](http://gemeen2.gemeentemuseum.nl/werkgroep/bijdrage/zoek-de-verschillen-vervolg)
+* [Zoek de verschillen - blog op Gemeen](http://gemeen.gemeentemuseum.nl/wat-doet-ie-nou-eigenlijk/bijdrage/zoek-de-verschillen)
+* [Zoek de verschillen - vervolg - blog op Gemeen](http://gemeen.gemeentemuseum.nl/wat-doet-ie-nou-eigenlijk/bijdrage/zoek-de-verschillen-vervolg)
