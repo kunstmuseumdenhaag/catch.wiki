@@ -89,7 +89,7 @@ It might be possible that you want to debug the advanced mus query. This can be 
 Some documents in the search index are marked private. This means that the supplier of the information has marked some of the content of the document as confidential. In this case, only the id of the document is returned, the rest of the fields is filtered out of the response.
 
 The contents of some private documents can be showed using an api key. Example:
-<a href="http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrandt%20nachtwacht&mus_apikey=4f8e8f9e7fa36a">http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrandt nachtwacht&mus_apikey=4f8e8f9e7fa36a</a>
+<a href="http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrandt&mus_apikey=4f8e8f9e7fa36a">http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrandt&mus_apikey=4f8e8f9e7fa36a</a>
 
     http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrandt nachtwacht&mus_apikey=4f8e8f9e7fa36a
 
