@@ -29,8 +29,7 @@ Below, the api definition is given. First an overview of the request format is g
 
 ### Request format
 An example of a request is given below:
-    http://catch.gemeentemuseum.nl/catch/service/mus/search?
-    mus_sq=rembrand&fl=creator
+    http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrand&fl=creator
 
 This request performs a simple MuS query and only the field creator is returned in the result list.
 
@@ -57,15 +56,14 @@ In the sections below, a detailed explanation of all the MuS specific request pa
 
 The mus_sq parameter is the simple query parameter. A full text search through all text fields should be done using this query. The mus_sq parameter is the same as the standard Solr q parameter. The query parser used is the edismax query parser. This cannot be altered.
 Example:
-    http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrand
-    nachtwacht
+    [http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrand nachtwacht](http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrand%20nachtwacht)
 
 #### mus_aq
 The mus_aq parameter is the advanced query parameter. The query syntax is somewhat different from the mus_sq query syntax: per field of the basic 5 fields a query following the MuS query syntax can be set. The MuS query syntax need to be surrounded by parentheses. The basic 5 fields are:
 * who
-* what 
-* where 
-* when 
+* what
+* where
+* when
 * how
 
 The names of these fields is self exlaining. So if you want to search for the 'Nachtwacht' not 'selfportret ' by 'Rembrand', the query per field would be:
@@ -76,8 +74,9 @@ The names of these fields is self exlaining. So if you want to search for the 'N
 Note that the required (+ or AND) is not supported in field queries because searching in a field implies that the key should match. Therefore required is default behavior.
 
 The full query is done by naming the field, a semicolon and then a valid MuS query surrounded by parentheses, followed by a space and the other field etc. The query to the nachtwacht by Rembrand would than be:
-    http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_aq=who:(rembrand
-    -selfportret) what:(nachtwacht)
+
+- <a href="http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_aq=who:(rembrand%20-selfportret)%20what:(nachtwacht)">http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_aq=who:(rembrand
+    -selfportret) what:(nachtwacht)</a>
 
 Any other field than the before mentioned fields will be filtered out without causing an error. If for whatever reason you want to query other fields, use the standard mus_sq parameter. This will be parsed using the edismax query parser of Solr.
 
@@ -90,7 +89,7 @@ It might be possible that you want to debug the advanced mus query. This can be 
 Some documents in the search index are marked private. This means that the supplier of the information has marked some of the content of the document as confidential. In this case, only the id of the document is returned, the rest of the fields is filtered out of the response.
 
 The contents of some private documents can be showed using an api key. Example:
-http://../search?mus_sq=rembrand nachtwacht&mus_apikey=4f8e8f9e7fa36a The API can be used without apikey.
+<a href="http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrand%20nachtwacht&mus_apikey=4f8e8f9e7fa36a">http://catch.gemeentemuseum.nl/catch/service/mus/search?mus_sq=rembrand nachtwacht&mus_apikey=4f8e8f9e7fa36a</a> The API can be used without apikey.
 
 ### Mus query syntax
 
@@ -293,6 +292,9 @@ The MuS search engine uses standard Solr Highlighting. For an explanation, use t
 
 ### Detail request
 To get all the information for a specific result, a detail request can be done. The request format is as follows:
-    http://catch.gemeentemuseum.nl/catch/service/mus/detail/[PIDnumber]
+
+- `http://catch.gemeentemuseum.nl/catch/service/mus/detail/[PIDnumber]`
+
 For a record with PIDnumber 10918x1y59910, the request would be:
-    http://catch.gemeentemuseum.nl/catch/service/mus/detail/10918x1y59910
+
+- http://catch.gemeentemuseum.nl/catch/service/mus/detail/10918x1y59910
