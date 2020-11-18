@@ -1,6 +1,6 @@
 ## Configuration of the service
 
-The service, which is written in the PHP micro frameword Slim, does all the fancy rewriting and query boosting. The settings should be added in the environment folder.
+The service, which is written in the PHP micro framework Slim, does all the fancy rewriting and query boosting. The settings should be added in the environment folder.
 The service itself can be found in the folder service/mus starting from the drupal root. There is not much that can be changed in the service without a very good understanding of Solr.
 
 ## Api key configuration.
