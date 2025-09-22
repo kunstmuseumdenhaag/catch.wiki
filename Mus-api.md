@@ -64,7 +64,8 @@ In the sections below, a detailed explanation of all the MuS specific request pa
 #### mus_sq
 
 The mus_sq parameter is the simple query parameter. A full-text search through all text fields should be done using this query. The mus_sq parameter is the same as the standard Solr q parameter. The query parser used is the edismax query parser. This cannot be altered.
-Example:
+
+example:
     [https://catch.kunstmuseum.nl/search?mus_sq=rembrandt nachtwacht](https://catch.kunstmuseum.nl/search?mus_sq=rembrandt%20nachtwacht)
 
 #### mus_aq
@@ -97,7 +98,9 @@ It might be possible that you want to debug the advanced mus query. This can be 
 
 Some documents in the search index are marked private. This means that the supplier of the information has marked some of the content of the document as confidential. In this case, only the id of the document is returned, the rest of the fields is filtered out of the response.
 
-The contents of some private documents can be showed using an api key. Example:
+The contents of some private documents can be showed using an api key. 
+
+example:
 <a href="https://catch.kunstmuseum.nl/search?mus_sq=rembrandt&mus_apikey=4f8e8f9e7fa36a">https://catch.kunstmuseum.nl/search?mus_sq=rembrandt&mus_apikey=4f8e8f9e7fa36a</a>
 
 The API can be used without apikey.
@@ -144,7 +147,7 @@ You can sort by index id using sort=_docid_ asc or sort=_docid_ desc. -->
 This parameter can be used to specify a query that can be used to restrict the super set of documents that can be returned, without influencing score. It can be very useful for speeding up complex queries since the queries specified with fq are cached independently from the main query.
 This parameter is mainly used to implement faceted browsing of the results.
 
-Example:
+example:
 
 - https://catch.kunstmuseum.nl/search?mus_sq=rembrandt&fq=what:pentekening
 
@@ -223,7 +226,9 @@ The table below represents all fields that can be used for all different use cas
 |￼￼alternative_number |￼￼string |x
 |￼￼alternative_number_type |￼￼￼￼string |x
 
-You can query on these fields by passing the _fieldname_ and _value_ separated by a semicolon to the _mus_sq_ query parameter, see example:
+You can query on these fields by passing the _fieldname_ and _value_ separated by a semicolon to the _mus_sq_ query parameter.
+
+example:
 
 - https://catch.kunstmuseum.nl/search?mus_sq=object_number:1073383
 
