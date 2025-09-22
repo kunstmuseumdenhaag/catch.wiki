@@ -223,6 +223,10 @@ The table below represents all fields that can be used for all different use cas
 |￼￼alternative_number |￼￼string |x
 |￼￼alternative_number_type |￼￼￼￼string |x
 
+You can query on these fields by passing the _fieldname_ and _value_ separated by a semicolon to the _mus_sq_ query parameter, see example:
+
+- https://catch.kunstmuseum.nl/search?mus_sq=object_number:1073383
+
 <!-- ### Faceting
 The MuS search engine uses standard Solr faceting. Each field can be used for facetting. -->
 
